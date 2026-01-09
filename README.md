@@ -1,5 +1,7 @@
 # Configuring osTicket on Azure
-
+<p align="center">
+<img src="https://i.imgur.com/Clzj7Xs.png" alt="osTicket logo"/>
+</p>
 **Lab Date:** January 17, 2023
 
 ## Overview
